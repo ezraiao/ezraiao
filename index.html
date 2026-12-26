@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ezra Cheng Iao — Cybersecurity</title>
-  <meta name="description" content="Ezra Cheng Iao, cybersecurity student at BYU-Idaho and Tier 1 SOC analyst. Enterprise security lab, SOAR automation, and detection work.">
+  <meta name="description" content="Ezra Cheng Iao, cybersecurity student at BYU-Idaho and Tier 1 SOC analyst. Enterprise security lab, SOAR automation, detection, and IAM work.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -38,11 +38,11 @@
       </p>
       <div class="hero-actions">
         <a class="btn btn-solid" href="#lab">Explore the lab</a>
-        <a class="btn btn-line" href="assets/Ezra_Cheng_Iao_Resume.pdf" download>Download résumé</a>
+        <a class="btn btn-line" href="#contact">Get in touch</a>
       </div>
       <dl class="hero-facts">
         <div><dt>GPA</dt><dd>3.98, full scholarship</dd></div>
-        <div><dt>Graduating</dt><dd>July 2027</dd></div>
+        <div><dt>Graduating</dt><dd>April 2028</dd></div>
         <div><dt>Languages</dt><dd>English, Mandarin, Cantonese</dd></div>
       </dl>
     </section>
@@ -144,21 +144,21 @@
       </div>
       <div class="project-list">
         <article class="project">
+          <p class="status status-live">Completed, December 2026</p>
+          <h3>Enterprise IAM architecture and governance</h3>
+          <p>A full identity and access management design for a simulated retail company. Microsoft Entra ID becomes the one sign-in for 10+ cloud, on-prem and store systems through SAML, OIDC and SCIM. I planned Conditional Access to take MFA from 40% to 100%, HR-driven joiner, mover and leaver automation that removes a leaver's access in 15 minutes, and just-in-time admin access through Entra PIM and a PAM vault with session recording. Delivered as a governance packet, seven architecture diagrams and an executive presentation.</p>
+          <p class="tags">Microsoft Entra ID, Entra PIM, SAML 2.0, OIDC, SCIM, Microsoft Sentinel</p>
+        </article>
+        <article class="project">
           <p class="status status-live">Shipped, August 2026</p>
           <h3>Poker AI assistant</h3>
           <p>A Python tool that estimates hand equity in real time with Monte Carlo simulation, plus a scikit-learn model trained on 50,000+ simulated hands to predict opponent behavior and bluff probability. Deployed as a Streamlit web app with a step-by-step beginner tutor mode.</p>
           <p class="tags">Python, scikit-learn, Streamlit</p>
         </article>
         <article class="project">
-          <p class="status status-wip">In progress</p>
-          <h3>Phishing email detector</h3>
-          <p>A web app where you upload an email and get a phishing-probability score with the reasons behind it. When it isn't sure, for example with an unfamiliar company domain, it asks you instead of guessing.</p>
-          <p class="tags">Python, machine learning, email analysis</p>
-        </article>
-        <article class="project">
           <p class="status status-live">Ongoing</p>
           <h3>Lab detection stack</h3>
-          <p>Security Onion 3.1 with custom Suricata rules, Sysmon and Elastic Agent on the domain controller and web server, and Palo Alto, IIS, and Security Onion logs flowing into Splunk through a custom Logstash pipeline.</p>
+          <p>Security Onion with custom Suricata rules, Sysmon and Elastic Agent on the domain controller and web server, and Palo Alto, IIS, and Security Onion logs flowing into Splunk through a custom Logstash pipeline.</p>
           <p class="tags">Security Onion, Suricata, Sysmon, Splunk</p>
         </article>
       </div>
@@ -178,11 +178,12 @@
             <li>AWS Certified Cloud Practitioner</li>
             <li>Google Cybersecurity Certificate</li>
             <li>TryHackMe SOC Level 1</li>
+            <li>CyberDefenders CCDL1</li>
           </ul>
         </div>
         <div>
           <h3>Education</h3>
-          <p><strong>B.S. Cybersecurity</strong>, Brigham Young University-Idaho<br>Expected July 2027 · GPA 3.98 · Full scholarship</p>
+          <p><strong>B.S. Cybersecurity</strong>, Brigham Young University-Idaho<br>Expected April 2028 · GPA 3.98 · Full scholarship</p>
           <p class="muted">Coursework: Security Assessment, Enterprise Network Security, SIEM operations</p>
         </div>
         <div class="tools">
@@ -190,6 +191,7 @@
           <dl>
             <dt>Monitoring and SIEM</dt><dd>Splunk, Security Onion, Suricata, Elastic Agent, Sysmon</dd>
             <dt>Network and access</dt><dd>Palo Alto, FortiGate, GlobalProtect VPN, Duo MFA, Apache Guacamole, Active Directory</dd>
+            <dt>Identity and access</dt><dd>Okta, Microsoft Entra ID (Conditional Access, PIM), SAML 2.0, OIDC, SCIM, RBAC/ABAC</dd>
             <dt>Automation and cloud</dt><dd>n8n, Docker, Python, AWS (EC2, VPC, IAM, S3, RDS), Wireshark</dd>
           </dl>
         </div>
@@ -199,7 +201,7 @@
     <!-- Contact -->
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <h2 id="contact-title">Let's talk</h2>
-      <p>I'm open to security engineering, SOC, and cloud security internships, in the US or Asia-Pacific. I work comfortably in English and Mandarin, and I'm from Macau.</p>
+      <p>I'm open to security engineering, SOC, IAM, and cloud security internships, in the US or Asia-Pacific. I work comfortably in English and Mandarin, and I'm from Macau.</p>
       <div class="contact-links">
         <a class="btn btn-solid" href="mailto:ezraiao98@gmail.com">Email me</a>
         <button class="btn btn-line" id="copy-email" data-email="ezraiao98@gmail.com">Copy email address</button>
